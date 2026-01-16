@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MedScan AI - Lab Analysis",
+  "description": "A secure, AI-powered medical lab report analysis application that extracts test results, provides patient-friendly explanations, and tracks health trends over time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
